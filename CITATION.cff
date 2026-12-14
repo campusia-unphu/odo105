@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Si usas este software, cítalo con estos metadatos."
+title: "ODO-105"
+type: software
+authors:
+  - family-names: "Berges-González"
+    given-names: "Napoleón"
+    affiliation: "Universidad Nacional Pedro Henríquez Ureña (UNPHU)"
+    orcid: "https://orcid.org/0000-0002-4498-1475"
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    affiliation: "Universidad Miguel Hernández de Elche"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+version: "1.0.0"
+date-released: "2026-12-14"
+url: "https://campusia-unphu.github.io/odo105/"
+repository-code: "https://github.com/campusia-unphu/odo105"
+license: MIT
