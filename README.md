@@ -2,7 +2,9 @@
 
 Tutor de IA estructurado para **Principios de Odontología (ODO-105)**, Doctor en Odontología, Universidad Nacional Pedro Henríquez Ureña (UNPHU). Es una aplicación web de un solo fichero: no necesita servidor ni instalación.
 
-**Usar la app:** https://campusia-unphu.github.io/odo105/ (dirección prevista; se activa al publicarla)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25211972.svg)](https://doi.org/10.5281/zenodo.25211972)
+
+**Usar la app:** https://campusia-unphu.github.io/odo105/
 
 **Idiomas:** español (por defecto), inglés y portugués. Se cambian con el selector de la barra superior o añadiendo `?lang=en` / `?lang=pt` a la URL.
 
@@ -88,7 +90,7 @@ Basada en la Guía Docente y en el Programa de ODO-105 (Escuela de Odontología,
 
 ## Cómo citar
 
-Berges-González, N. y Borrás Rocher, F. (2026). *ODO-105: tutor de IA estructurado de Principios de Odontología* (v1.0.0) [Software].
+Berges-González, N. y Borrás Rocher, F. (2026). *ODO-105: tutor de IA estructurado de Principios de Odontología* (v1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25211972
 
 ## Licencia
 
